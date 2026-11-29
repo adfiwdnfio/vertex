@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:37:14.501Z",
+  "generatedAt": "2026-11-29T20:54:41.013Z",
   "sources": [
     "Stooq",
     "CoinGecko"
@@ -7,26 +7,26 @@
   "quotes": {
     "BTC": {
       "name": "BTC",
-      "price": 58729,
-      "prevClose": 59227.68583308097,
-      "change": -498.68583308097004,
-      "pct": -0.8419809520945868
+      "price": 60205,
+      "prevClose": 59268.008033216945,
+      "change": 936.9919667830545,
+      "pct": 1.5809405409034674
     }
   },
   "futures": {
     "BTC": {
       "name": "BTC",
-      "price": 58729,
-      "prevClose": 59227.68583308097,
-      "change": -498.68583308097004,
-      "pct": -0.8419809520945868
+      "price": 60205,
+      "prevClose": 59268.008033216945,
+      "change": 936.9919667830545,
+      "pct": 1.5809405409034674
     }
   },
   "errors": [
-    "Error: 404 Not Found for https://stooq.com/q/l/?s=%5Espx&f=sd2t2ohlcvp&h&e=csv",
-    "Error: 404 Not Found for https://stooq.com/q/l/?s=%5Endq&f=sd2t2ohlcvp&h&e=csv",
-    "Error: 404 Not Found for https://stooq.com/q/l/?s=%5Edji&f=sd2t2ohlcvp&h&e=csv",
-    "Error: 404 Not Found for https://stooq.com/q/l/?s=qqq.us&f=sd2t2ohlcvp&h&e=csv",
-    "Error: 404 Not Found for https://stooq.com/q/l/?s=nvda.us&f=sd2t2ohlcvp&h&e=csv"
+    "TypeError: fetch failed",
+    "TypeError: fetch failed",
+    "TypeError: fetch failed",
+    "TypeError: fetch failed",
+    "TypeError: fetch failed"
   ]
 }
